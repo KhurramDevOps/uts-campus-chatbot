@@ -1,0 +1,80 @@
+{
+  "university": "University of Technology Sarawak (UTS)",
+  "cafe_name": "UTS Campus Cafe & Cafeteria",
+  "location": "Main Campus, Ground Floor, Student Centre",
+  "operating_hours": {
+    "monday_to_friday": "7:30 AM - 6:00 PM",
+    "saturday": "8:00 AM - 2:00 PM (selected stalls only)",
+    "sunday_and_public_holidays": "Closed",
+    "peak_hours": "12:00 PM - 1:30 PM"
+  },
+  "stalls": [
+    {
+      "name": "Stall 1 - Local Rice & Noodles",
+      "category": "Main Meals",
+      "halal": true,
+      "menu": [
+        { "item": "Nasi Lemak Ayam", "price_rm": 7.50, "notes": "Served with egg, sambal, and fried chicken" },
+        { "item": "Chicken Fried Rice", "price_rm": 7.00, "notes": "Available mild or spicy" },
+        { "item": "Kolo Mee", "price_rm": 6.00, "notes": "Sarawak-style dry noodles" },
+        { "item": "Mee Goreng", "price_rm": 6.50, "notes": "Vegetarian option available on request" }
+      ]
+    },
+    {
+      "name": "Stall 2 - Cafe Bites & Quick Meals",
+      "category": "Snacks & Light Meals",
+      "halal": true,
+      "menu": [
+        { "item": "Chicken Wrap", "price_rm": 8.00, "notes": "Grilled chicken with lettuce and sauce" },
+        { "item": "Tuna Sandwich", "price_rm": 5.50, "notes": "Freshly made daily" },
+        { "item": "Croissant", "price_rm": 4.50, "notes": "Plain butter croissant" },
+        { "item": "French Fries", "price_rm": 5.00, "notes": "Regular portion" }
+      ]
+    },
+    {
+      "name": "Stall 3 - Coffee, Tea & Cold Drinks",
+      "category": "Beverages",
+      "halal": true,
+      "menu": [
+        { "item": "Iced Milo", "price_rm": 3.50 },
+        { "item": "Teh Tarik (Hot/Iced)", "price_rm": 2.50 },
+        { "item": "Iced Americano", "price_rm": 5.00 },
+        { "item": "Iced Latte", "price_rm": 6.50 },
+        { "item": "Mineral Water", "price_rm": 1.50 }
+      ]
+    }
+  ],
+  "ordering_and_payment": {
+    "steps": [
+      "Check the stall menu board and queue at the respective counter during operating hours.",
+      "Place your order and inform the staff whether it is for dine-in or takeaway.",
+      "Complete payment at the counter before collecting your food or drink.",
+      "Wait for your order number or name to be called at the pickup area."
+    ],
+    "payment_methods": [
+      "Cash (Malaysian Ringgit)",
+      "DuitNow QR",
+      "S Pay Global (Sarawak Pay)"
+    ],
+    "takeaway_note": "Takeaway containers are available at the counter; bringing your own reusable container is welcome."
+  },
+  "cafe_services": [
+    {
+      "service": "Dine-in Seating Area",
+      "details": "Indoor air-conditioned seating and shared tables available for students and staff during operating hours."
+    },
+    {
+      "service": "Campus Wi-Fi Access",
+      "details": "Students can connect to the university Wi-Fi using their student credentials while dining or studying."
+    },
+    {
+      "service": "Power Outlets",
+      "details": "Charging sockets are located along the side walls of the seating area."
+    },
+    {
+      "service": "Self-Service Return Station",
+      "details": "Please return trays and dispose of waste at the designated bins near the cafeteria exit."
+    }
+  ],
+  "limitations_note": "This chatbot provides static reference information only. It cannot check real-time food availability, queue length, live prices, or place/cancel orders."
+}
