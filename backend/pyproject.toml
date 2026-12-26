@@ -1,0 +1,13 @@
+[project]
+name = "uts-campus-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.168.5",
+    "groq>=1.7.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.5",
+    "uvicorn>=0.58.0",
+]
